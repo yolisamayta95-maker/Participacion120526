@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f8ff;
+    background-color: #1069b8;
     margin: 20px;
 }
 
@@ -34,7 +34,7 @@ a:hover {
 
 /* Formularios */
 form {
-    background-color: white;
+    background-color: rgb(180, 221, 239);
     padding: 20px;
     width: 400px;
     border-radius: 10px;
@@ -46,13 +46,13 @@ input, select {
     width: 95%;
     padding: 8px;
     margin: 8px 0;
-    border: 1px solid gray;
+    border: 1px solid rgb(28, 126, 211);
     border-radius: 5px;
 }
 
 /* Botón */
 button {
-    background-color: green;
+    background-color: yellow;
     color: white;
     padding: 10px 20px;
     border: none;
@@ -60,7 +60,7 @@ button {
 }
 
 button:hover {
-    background-color: darkgreen;
+    background-color: red;
 }
 
 /* Lista de registros */
@@ -78,7 +78,7 @@ body {
     font-family: Arial, sans-serif;
     
     /* Imagen de fondo */
-    background-image: url("fondo.jpg");
+    background-image: url("hospital.jpg");
     
     /* Que cubra toda la pantalla */
     background-size: cover;
