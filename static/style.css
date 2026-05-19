@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 20px;
+}
+
+/* Título principal */
+h1 {
+    color: white;
+    background-color: #0077b6;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Subtítulos */
+h2 {
+    color: #023e8a;
+}
+
+/* Menú */
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #0096c7;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+a:hover {
+    background-color: #023e8a;
+}
+
+/* Formularios */
+form {
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px gray;
+}
+
+/* Cajas de texto */
+input, select {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Botón */
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+/* Lista de registros */
+p {
+    background-color: white;
+    padding: 10px;
+    border-left: 5px solid #0077b6;
+    border-radius: 5px;
+}
+.menu{
+    text-align: center;
+    margin-bottom: 70px;
+}
+body {
+    font-family: Arial, sans-serif;
+    
+    /* Imagen de fondo */
+    background-image: url("fondo.jpg");
+    
+    /* Que cubra toda la pantalla */
+    background-size: cover;
+    
+    /* Que no se repita */
+    background-repeat: no-repeat;
+    
+    /* Que quede fija al mover */
+    background-attachment: fixed;
+    
+    margin: 20px;
+}

@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Consultas</h2>
+
+<form method="POST">
+
+    Fecha:
+    <input name="fecha"><br><br>
+
+    Diagnóstico:
+    <input name="diagnostico"><br><br>
+
+    Tratamiento:
+    <input name="tratamiento"><br><br>
+
+    Médico:
+    <select name="id_medico">
+        {% for m in medicos %}
+        <option value="{{m.id_medico}}">
+            {{m.nombre}}
+        </option>
+        {% endfor %}
+    </select>
+
+    Paciente:
+    <select name="id_paciente">
+        {% for p in pacientes %}
+        <option value="{{p.id_paciente}}">
+            {{p.nombre}}
+        </option>
+        {% endfor %}
+    </select>
+
+    <button>Guardar</button>
+</form>
+
+<hr>
+
+{% for c in consultas %}
+<p>
+    {{c.fecha}} |
+    {{c.medico.nombre}} |
+    {{c.paciente.nombre}} |
+    {{c.diagnostico}}
+</p>
+{% endfor %}
+{% endblock %}

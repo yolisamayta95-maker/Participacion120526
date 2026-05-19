@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Pacientes</h2>
+
+<form method="POST">
+    <input name="nombre" placeholder="Nombre">
+    <input name="edad" placeholder="Edad">
+    <input name="direccion" placeholder="Dirección">
+    <input name="telefono" placeholder="Teléfono">
+    <button>Guardar</button>
+</form>
+
+<hr>
+
+{% for p in pacientes %}
+<p>{{p.nombre}} - {{p.edad}} años</p>
+{% endfor %}
+{% endblock %}
